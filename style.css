@@ -1,0 +1,107 @@
+/* Variables de Diseño y Accesibilidad */
+:root {
+    --primary: #1a252f;
+    --accent: #2980b9;
+    --bg-light: #f8f9fa;
+    --text: #333333; /* Alto contraste para legibilidad  */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text);
+    line-height: 1.7;
+    margin: 0;
+}
+
+header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+.btn-nav {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.main-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Estilo de los Contenedores (Cards) [cite: 19, 23] */
+.essay-box {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid #ddd;
+    overflow: hidden; /* Evita que los floats se salgan del contenedor */
+}
+
+.essay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 25px;
+}
+
+/* ESTILO DE IMÁGENES - Corregido para evitar encimado */
+.essay-image.right-float {
+    float: right;
+    width: 280px;
+    margin: 0 0 20px 25px; /* Espacio para que el texto no toque la imagen */
+    padding: 10px;
+    background: #fdfdfd;
+    border: 1px solid #eee;
+}
+
+.essay-image.center-img {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.essay-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 8px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Tabla Comparativa  */
+.table-container { margin-top: 20px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background-color: #f1f1f1; }
+
+/* Legibilidad y Formato (Puntos extra en Checklist)  */
+p { text-align: justify; margin-bottom: 1.5rem; }
+
+footer { text-align: center; padding: 30px; color: #777; font-size: 0.9rem; }
+
+/* Corrección para dispositivos móviles */
+@media (max-width: 650px) {
+    .essay-image.right-float {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+}
